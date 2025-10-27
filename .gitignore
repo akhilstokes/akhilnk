@@ -36,6 +36,7 @@ server/.env
 *.swo
 *~
 
+
 # Test coverage
 coverage/
 *.lcov
@@ -57,3 +58,13 @@ uploads/
 # Package lock files (optional - uncomment if you want to ignore)
 # package-lock.json
 # yarn.lock
+# Ignore everything
+*
+
+# But not these folders
+!client/
+!server/
+
+# (Optional) Ignore node_modules inside them
+client/node_modules/
+server/node_modules/
